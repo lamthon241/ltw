@@ -16,8 +16,7 @@
         ],
     },
 
-    ///////////////////////////////////
-    // DEFAULT MENU
+    
     {
         path: '/dashboard',
         name: 'Dashboard',
@@ -50,7 +49,13 @@
         component: './ProductList',
         icon: 'TableOutlined',    
     },
-  
+
+    {
+		name: 'Quản lý Bán hàng',
+		path: '/order-management',
+		component: './OrderManagement',
+		icon: 'ShopOutlined',
+   },
     
     {
         path: '/notification',
@@ -62,7 +67,7 @@
     },
     {
         path: '/',
-        redirect: '/dashboard', // Thường nên có redirect về trang chủ nếu vào root
+        redirect: '/dashboard', 
     },
     {
         path: '/403',
