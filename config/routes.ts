@@ -16,7 +16,6 @@
         ],
     },
 
-    
     {
         path: '/dashboard',
         name: 'Dashboard',
@@ -42,7 +41,6 @@
         component: './TodoList',
     },
 
-    
     {
         name: 'Quản lý sản phẩm',  
         path: '/product-list',  
@@ -51,11 +49,25 @@
     },
 
     {
-		name: 'Quản lý Bán hàng',
-		path: '/order-management',
-		component: './OrderManagement',
-		icon: 'ShopOutlined',
-   },
+        name: 'Quản lý Bán hàng',
+        path: '/order-management',
+        component: './OrderManagement',
+        icon: 'ShopOutlined',
+    },
+    
+    
+    {
+        name: 'TH01 - Bài 1',
+        path: '/th01-bai1',
+        component: './TH01/NumberGuessing', 
+        icon: 'TrophyOutlined',
+    },
+    {
+        name: 'TH01 - Bài 2',
+        path: '/th01-bai2',
+        component: './TH01/StudyTracker', 
+        icon: 'BookOutlined',
+    },
     
     {
         path: '/notification',
@@ -79,6 +91,7 @@
         component: './exception/DangCapNhat',
         layout: false,
     },
+   
     {
         component: './exception/404',
     },
