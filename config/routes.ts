@@ -60,19 +60,31 @@
         name: 'TH01 - Bài 1',
         path: '/th01-bai1',
         component: './TH01/NumberGuessing', 
-        icon: 'TrophyOutlined',
+    
     },
     {
         name: 'TH01 - Bài 2',
         path: '/th01-bai2',
         component: './TH01/StudyTracker', 
-        icon: 'BookOutlined',
+        
+    },
+
+   {
+        name: 'TH02 - Bài 1',
+        path: '/th02-bai1',
+        component: './TH02/Bai1', 
+    },
+    {
+        name: 'TH02 - Bài 2',
+        path: '/th02-bai2',
+        component: './TH02/Bai2', 
+      
     },
     
     {
         path: '/notification',
         routes: [
-            // ...
+            
         ],
         layout: false,
         hideInMenu: true,
