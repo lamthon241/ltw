@@ -80,6 +80,12 @@
         component: './TH02/Bai2', 
       
     },
+    {
+        name: 'TH03',
+        path: '/th03-booking',
+        component: './TH03/AppointmentBooking',
+ 
+    },
     
     {
         path: '/notification',
