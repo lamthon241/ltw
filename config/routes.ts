@@ -86,7 +86,13 @@
         component: './TH03/AppointmentBooking',
  
     },
-    
+
+    {
+        name: 'TH04',
+        path: '/th04-diploma',
+        component: './TH04/DiplomaManagement',
+       
+    },
     {
         path: '/notification',
         routes: [
