@@ -94,6 +94,11 @@
        
     },
     {
+        name: 'TH05 - Câu lạc bộ',
+        path: '/th05-club',
+        component: './ClubManagement',
+    },
+    {
         path: '/notification',
         routes: [
             
