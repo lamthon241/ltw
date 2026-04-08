@@ -98,6 +98,14 @@
         path: '/th05-club',
         component: './ClubManagement',
     },
+
+    {
+        name: 'TH06',
+        path: '/th-travel-planner',
+        component: './TravelPlanner',
+       
+    },
+
     {
         path: '/notification',
         routes: [
