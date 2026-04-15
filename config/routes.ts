@@ -94,7 +94,7 @@
        
     },
     {
-        name: 'TH05 - Câu lạc bộ',
+        name: 'TH05 ',
         path: '/th05-club',
         component: './ClubManagement',
     },
@@ -105,7 +105,12 @@
         component: './TravelPlanner',
        
     },
-
+{ 
+        name: 'KTGK',
+        path: '/ktgk', 
+        component: './KTGK',
+        
+},
     {
         path: '/notification',
         routes: [
