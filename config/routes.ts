@@ -55,21 +55,18 @@
         icon: 'ShopOutlined',
     },
     
-    
+    // --- CÁC BÀI THỰC HÀNH ---
     {
         name: 'TH01 - Bài 1',
         path: '/th01-bai1',
         component: './TH01/NumberGuessing', 
-    
     },
     {
         name: 'TH01 - Bài 2',
         path: '/th01-bai2',
         component: './TH01/StudyTracker', 
-        
     },
-
-   {
+    {
         name: 'TH02 - Bài 1',
         path: '/th02-bai1',
         component: './TH02/Bai1', 
@@ -78,44 +75,43 @@
         name: 'TH02 - Bài 2',
         path: '/th02-bai2',
         component: './TH02/Bai2', 
-      
     },
     {
         name: 'TH03',
         path: '/th03-booking',
         component: './TH03/AppointmentBooking',
- 
     },
-
     {
         name: 'TH04',
         path: '/th04-diploma',
         component: './TH04/DiplomaManagement',
-       
     },
     {
-        name: 'TH05 ',
+        name: 'TH05',
         path: '/th05-club',
         component: './ClubManagement',
     },
-
     {
         name: 'TH06',
         path: '/th-travel-planner',
         component: './TravelPlanner',
-       
     },
-{ 
+    { 
         name: 'KTGK',
         path: '/ktgk', 
         component: './KTGK',
-        
-},
+        icon: 'ShoppingCartOutlined',
+    },
+    {
+        name: 'TH07 - Blog Cá Nhân',
+        path: '/th07-blog',
+        component: './TH07/index',
+    },
+    
+    // --- HỆ THỐNG EXCEPTION ---
     {
         path: '/notification',
-        routes: [
-            
-        ],
+        routes: [],
         layout: false,
         hideInMenu: true,
     },
@@ -133,7 +129,6 @@
         component: './exception/DangCapNhat',
         layout: false,
     },
-   
     {
         component: './exception/404',
     },
