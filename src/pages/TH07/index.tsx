@@ -223,7 +223,7 @@ const TH07: React.FC = () => {
             <Row justify="center">
               <Col xs={24} md={12} style={{ textAlign: 'center' }}>
                 <Avatar size={120} src="https://api.dicebear.com/7.x/avataaars/svg?seed=Admin" style={{ marginBottom: 16, border: '2px solid #1890ff' }} />
-                <Title level={3}>Trần Lập Trình</Title>
+                <Title level={3}>Trương Phúc Lâm</Title>
                 <Text type="secondary" style={{ display: 'block', marginBottom: 16 }}>Fullstack Developer | Ghiền Code | Yêu Cà phê</Text>
                 <Paragraph style={{ fontSize: 16 }}>
                   Xin chào! Tôi là một lập trình viên đam mê khám phá công nghệ mới. 

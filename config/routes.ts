@@ -107,7 +107,11 @@
         path: '/th07-blog',
         component: './TH07/index',
     },
-    
+    {
+    name: 'TH08 - App Thể Dục',
+        path: '/th08-fitness',
+        component: './TH08/index'
+    },
     // --- HỆ THỐNG EXCEPTION ---
     {
         path: '/notification',
