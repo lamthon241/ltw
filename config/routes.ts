@@ -112,6 +112,11 @@
         path: '/th08-fitness',
         component: './TH08/index'
     },
+    {
+        name: 'TH09 ',
+        path: '/th09',
+        component: './TH09/index', 
+    },
     // --- HỆ THỐNG EXCEPTION ---
     {
         path: '/notification',
